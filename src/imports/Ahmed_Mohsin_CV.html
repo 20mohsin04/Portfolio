@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<title>Ahmed Mohsin CV</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+@page { size:A4; margin:9mm 12mm; }
+body { font-family:'Inter',-apple-system,'Helvetica Neue',Arial,'DejaVu Sans',sans-serif;
+  color:#2f3a45; font-size:9.2pt; line-height:1.28; }
+
+/* Header */
+.header { text-align:center; padding-bottom:6px; border-bottom:2px solid #21476e; margin-bottom:7px; }
+.header h1 { font-size:23pt; font-weight:800; color:#16243a; letter-spacing:-0.4px; line-height:1; }
+.tagline { font-size:8.4pt; font-weight:600; text-transform:uppercase; letter-spacing:3px;
+  color:#21476e; margin-top:5px; }
+.contact-line { font-size:9pt; color:#5a6573; margin-top:7px; }
+.contact-line a { color:#21476e; text-decoration:none; font-weight:500; }
+.sep { color:#c2cbd5; }
+
+/* Sections */
+.section { margin-top:8px; }
+.section-title { font-size:9.5pt; font-weight:700; text-transform:uppercase; letter-spacing:2px;
+  color:#21476e; border-bottom:1.6px solid #d7dfe8; padding-bottom:3px; margin-bottom:5px; }
+.section-title::before { content:''; display:inline-block; width:7px; height:7px; background:#21476e;
+  margin-right:8px; vertical-align:middle; position:relative; top:-1px; }
+
+/* Entries */
+.entry { margin-bottom:4px; }
+.entry-header { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1px; }
+.entry-title { font-weight:700; font-size:10.4pt; color:#16243a; }
+.entry-date { font-size:8.4pt; color:#7c8794; white-space:nowrap; font-family:'JetBrains Mono',monospace; letter-spacing:-0.2px; }
+.entry-subtitle { font-size:9pt; color:#5a6573; font-style:italic; margin-bottom:3px; }
+.tech-tag { font-size:8pt; color:#8a94a0; font-family:'JetBrains Mono',monospace; white-space:nowrap; }
+
+/* Lists */
+ul { list-style:none; }
+li { position:relative; padding-left:14px; margin-bottom:1.5px; font-size:9.1pt; color:#3a444f; }
+li::before { content:'•'; position:absolute; left:1px; color:#3b7cb5; font-size:9pt; top:0.5px; }
+.module-line { font-size:9pt; color:#3a444f; padding-left:14px; margin-top:1px; }
+.module-label { font-weight:600; color:#5a6573; }
+
+/* Skills */
+.skills-grid { display:grid; grid-template-columns:1fr 1fr; gap:4px 26px; }
+.skill-item { font-size:9pt; color:#3a444f; }
+.skill-item strong { color:#21476e; font-weight:600; }
+</style></head><body>
+
+<div class="header">
+  <h1>Ahmed Mohsin</h1>
+  <div class="tagline">Computer Science Student &nbsp;&middot;&nbsp; Software Engineering</div>
+  <div class="contact-line">
+    London, UK <span class="sep">&nbsp;|&nbsp;</span> 07595 313715 <span class="sep">&nbsp;|&nbsp;</span>
+    <a href="mailto:2232404@brunel.ac.uk">2232404@brunel.ac.uk</a> <span class="sep">&nbsp;|&nbsp;</span>
+    <a href="https://linkedin.com/in/ahmed-mohsin">linkedin.com/in/ahmed-mohsin</a> <span class="sep">&nbsp;|&nbsp;</span>
+    <a href="https://github.com/20mohsin04">github.com/20mohsin04</a>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Technical Skills</div>
+  <div class="skills-grid">
+    <div class="skill-item"><strong>Languages:</strong> Java, JavaScript (ES6+), HTML/CSS</div>
+    <div class="skill-item"><strong>Frameworks &amp; Runtime:</strong> React, Node.js, Electron, REST APIs</div>
+    <div class="skill-item"><strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code, IntelliJ, Raspberry Pi, Linux</div>
+    <div class="skill-item"><strong>AI &amp; APIs:</strong> Google Calendar &amp; Gmail APIs, Google Gemini API, prompt engineering</div>
+    <div class="skill-item"><strong>Concepts:</strong> OOP, Algorithms &amp; Data Structures, event-driven programming</div>
+    <div class="skill-item"><strong>Ways of working:</strong> Version control (Git), collaborative team projects</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Education</div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Brunel University London</span>
+      <span class="entry-date">Sep 2024 – Jun 2027</span></div>
+    <div class="entry-subtitle">BSc Computer Science</div>
+    <div class="module-line"><span class="module-label">Key Modules:</span> Software Development and Management,
+      Algorithms and their Applications, Fundamentals of Algorithms, Networks and Operating Systems,
+      Logic and Computation, Usability Engineering</div>
+  </div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Hatch End Sixth Form, Harrow</span>
+      <span class="entry-date">Sep 2020 – Jun 2022</span></div>
+    <ul><li>A-Levels: Economics (A), Business Studies (B), Psychology (B), Sociology (C)</li></ul>
+  </div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Hatch End High School, Harrow</span>
+      <span class="entry-date">Sep 2015 – Jun 2020</span></div>
+    <ul><li>9 GCSEs including Maths, English, Biology and Physics</li></ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Experience</div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Hackathon Participant, Best SDG Award Winner</span>
+      <span class="entry-date">Apr 2026</span></div>
+    <div class="entry-subtitle">Hillingdon Council &times; Brunel &times; Microsoft &times; ICS.AI Hackathon</div>
+    <ul>
+      <li>Took the lead on the technical build, developing an AI-powered chatbot widget for the Hillingdon Council website to help residents find information and resolve queries in natural language</li>
+      <li>Team won the Best Sustainable Development Goals (SDG) Alignment Award across all competing teams</li>
+      <li>Delivered a working solution within a single day and presented it to judges from industry and local government</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Student Ambassador</span>
+      <span class="entry-date">Sep 2024 – Present</span></div>
+    <div class="entry-subtitle">Brunel University London</div>
+    <ul>
+      <li>Represent the university at open days and offer-holder events, delivering campus tours and supporting the Events and Student Recruitment teams</li>
+      <li>Developed strong public-speaking and interpersonal skills through regular engagement with diverse audiences</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Projects</div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Pulse Hub: AI-Powered Productivity Desktop App</span>
+      <span class="tech-tag">Electron · React · Google APIs · Gemini</span></div>
+    <ul>
+      <li>Built a desktop application integrating the Google Calendar and Gmail APIs for daily schedule management and email triage</li>
+      <li>Implemented an AI advisor using the Gemini API with structured prompting, returning schedule proposals with a confirm/dismiss interface</li>
+      <li>Added a local command parser so common scheduling actions work offline, without an API call</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">UK Crime Data Visualiser</span>
+      <span class="tech-tag">React · REST API · Database</span></div>
+    <div class="entry-subtitle">Backend &middot; Second-year team project</div>
+    <ul>
+      <li>Responsible for the backend: retrieved live data from the Metropolitan Police API and stored and organised it in a database, ready for visualisation</li>
+      <li>Contributed front-end work to display the data as interactive graphs and charts</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="entry-header"><span class="entry-title">Autonomous Light-Seeking Robot (SwiftBot)</span>
+      <span class="tech-tag">Java · Raspberry Pi · Computer Vision</span></div>
+    <div class="entry-subtitle">Solo university coursework</div>
+    <ul>
+      <li>Programmed a Raspberry-Pi-based SwiftBot in Java to autonomously seek the brightest light source using a sense, think, act control loop</li>
+      <li>Wrote a custom image-analysis routine from scratch (no CV library): split each frame into regions and compared average grayscale brightness to choose a direction</li>
+      <li>Added ultrasonic obstacle detection with status underlights, a randomised search when light was lost, run-time logging, and coordinated asynchronous button input using a CountDownLatch</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">Interests</div>
+  <ul>
+    <li><strong>AI &amp; Emerging Technology:</strong> building with LLMs and AI APIs; exploring AI-augmented productivity tools</li>
+    <li><strong>Fitness:</strong> regular gym training that builds consistency and discipline carrying into focused work</li>
+    <li><strong>Personal Projects:</strong> building and iterating on side projects, hosted on GitHub</li>
+  </ul>
+</div>
+
+</body></html>
