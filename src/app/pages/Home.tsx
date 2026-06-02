@@ -52,6 +52,7 @@ const projects = [
     accentText: "text-violet-700",
     body: "A desktop app that integrates Google Calendar and Gmail APIs for daily scheduling and email triage. It features an AI advisor built on the Gemini API that uses structured prompting to propose schedules. I also wrote a local command parser so common actions work offline without needing an API call.",
     tags: ["Electron", "React", "Gemini API", "Google APIs"],
+    githubUrl: "https://github.com/20mohsin04/PulseHub",
     featured: true,
   },
   {
@@ -64,6 +65,7 @@ const projects = [
     accentText: "text-amber-700",
     body: "I led the technical build of an AI-powered chatbot widget for the Hillingdon Council website. It helps residents find information and resolve queries using natural language. Our team won the Best SDG Alignment Award at the joint hackathon hosted by Hillingdon Council, Brunel, Microsoft, and ICS.AI.",
     tags: ["AI", "NLP", "Hackathon", "Best SDG Award"],
+    githubUrl: "https://github.com/20mohsin04/hillingdon-chatbot",
     featured: false,
   },
   {
@@ -76,6 +78,7 @@ const projects = [
     accentText: "text-rose-700",
     body: "I owned the backend for this team project. I retrieved live data from the Metropolitan Police API and designed the database schema to store and organise it. I also contributed to the frontend by rendering the data into interactive React graphs and charts.",
     tags: ["React", "REST API", "Database", "SQL"],
+    githubUrl: "https://github.com/BrunelCS/cs2001-2024-25-group-14",
     featured: false,
   },
   {
@@ -88,6 +91,7 @@ const projects = [
     accentText: "text-cyan-700",
     body: "I programmed a Raspberry Pi SwiftBot in Java to autonomously seek the brightest light source using a sense, think, and act loop. I wrote a custom image-analysis routine entirely from scratch without any computer vision libraries. It features ultrasonic obstacle detection, status underlights, randomised search patterns, and async button input using a CountDownLatch.",
     tags: ["Java", "Raspberry Pi", "Computer Vision"],
+    githubUrl: "https://github.com/20mohsin04/swiftbot",
     featured: false,
   },
 ];
@@ -454,6 +458,16 @@ export function Home() {
                             {t}
                           </span>
                         ))}
+                        {p.githubUrl && (
+                          <a
+                            href={p.githubUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-lg border-2 border-neutral-200 bg-white px-3 py-1 text-sm font-bold text-neutral-700 transition-colors hover:border-neutral-900 hover:bg-neutral-900 hover:text-white"
+                          >
+                            <Github className="h-4 w-4" /> View Code
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -503,6 +517,16 @@ export function Home() {
                             {t}
                           </span>
                         ))}
+                        {p.githubUrl && (
+                          <a
+                            href={p.githubUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-1 rounded-md border border-neutral-200 bg-white px-2 py-0.5 text-xs font-bold text-neutral-700 transition-colors hover:border-neutral-900 hover:bg-neutral-900 hover:text-white"
+                          >
+                            <Github className="h-3 w-3" /> View Code
+                          </a>
+                        )}
                       </div>
                     </div>
                   </motion.article>
