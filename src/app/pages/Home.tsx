@@ -69,7 +69,7 @@ const projects = [
     featured: false,
   },
   {
-    title: "UK Crime Data Visualiser",
+    title: "Bladewatcher",
     tagline: "Backend Lead · Second-year team project",
     icon: Database,
     gradient: "from-rose-500 to-pink-500",
